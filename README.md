@@ -1,12 +1,12 @@
-# 🎓 Student Performance Analytics Dashboard
+# Student Performance Analytics Dashboard
 
-## 📌 Overview
+## Overview
 
 The Student Performance Analytics Dashboard is an interactive Power BI report designed to provide insights into student demographics, academic performance, teacher distribution, school statistics, and geographical trends. The dashboard enables education stakeholders to monitor key performance indicators (KPIs), identify performance gaps, and make data-driven decisions.
 
 ---
 
-## 📊 Dashboard Pages
+## Dashboard Pages
 
 ### 1. Key Performance Indicators (KPIs)
 Provides a high-level overview of the dataset, including important metrics such as:
